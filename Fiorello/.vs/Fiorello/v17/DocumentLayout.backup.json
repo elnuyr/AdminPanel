@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|c:\\users\\nesir\\desktop\\fiorellomvc\\fiorello\\areas\\admin\\views\\slider\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|solutionrelative:areas\\admin\\views\\slider\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|c:\\users\\nesir\\desktop\\fiorellomvc\\fiorello\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|solutionrelative:areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|c:\\users\\nesir\\desktop\\fiorellomvc\\fiorello\\areas\\admin\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|solutionrelative:areas\\admin\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|c:\\users\\nesir\\desktop\\fiorellomvc\\fiorello\\services\\sliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|solutionrelative:services\\sliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|c:\\users\\nesir\\desktop\\fiorellomvc\\fiorello\\services\\interfaces\\isliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|solutionrelative:services\\interfaces\\isliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|c:\\users\\nesir\\desktop\\fiorellomvc\\fiorello\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|solutionrelative:services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|c:\\users\\nesir\\desktop\\fiorellomvc\\fiorello\\services\\interfaces\\isliderinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|solutionrelative:services\\interfaces\\isliderinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|c:\\users\\nesir\\desktop\\fiorellomvc\\fiorello\\viewmodels\\slider\\slidervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|solutionrelative:viewmodels\\slider\\slidervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|c:\\users\\nesir\\desktop\\fiorellomvc\\fiorello\\viewmodels\\slider\\slideruivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A577023-80F4-4FE1-A1A9-DD5895E79DF8}|Fiorello.csproj|solutionrelative:viewmodels\\slider\\slideruivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T20:45:46.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T20:45:38.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SliderController.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\SliderController.cs",
+              "ToolTip": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\SliderController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T20:44:16.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\Services\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\Services\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T20:43:16.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ISliderInfoService.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\Services\\Interfaces\\ISliderInfoService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ISliderInfoService.cs",
+              "ToolTip": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\Services\\Interfaces\\ISliderInfoService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ISliderInfoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T20:43:15.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ISliderService.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\Services\\Interfaces\\ISliderService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ISliderService.cs",
+              "ToolTip": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\Services\\Interfaces\\ISliderService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ISliderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T20:42:40.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SliderService.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\Services\\SliderService.cs",
+              "RelativeDocumentMoniker": "Services\\SliderService.cs",
+              "ToolTip": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\Services\\SliderService.cs",
+              "RelativeToolTip": "Services\\SliderService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T20:42:18.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SliderUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\ViewModels\\Slider\\SliderUIVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\Slider\\SliderUIVM.cs",
+              "ToolTip": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\ViewModels\\Slider\\SliderUIVM.cs",
+              "RelativeToolTip": "ViewModels\\Slider\\SliderUIVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T20:42:07.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SliderVM.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\ViewModels\\Slider\\SliderVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\Slider\\SliderVM.cs",
+              "ToolTip": "C:\\Users\\nesir\\Desktop\\FiorelloMVC\\Fiorello\\ViewModels\\Slider\\SliderVM.cs",
+              "RelativeToolTip": "ViewModels\\Slider\\SliderVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T20:42:05.024Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
